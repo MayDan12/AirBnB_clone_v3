@@ -7,6 +7,8 @@ from api.v1.views import app_views
 import os
 
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.register_blueprint(app_views)
 
